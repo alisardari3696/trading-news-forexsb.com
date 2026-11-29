@@ -15,12 +15,12 @@ MAX_FWD_WINDOW = 100          # Max Forward Test Window Size
 TOP_DELTA_CUTOFF_PCT = 50.0   # Top Lowest Delta Percentage Cutoff (e.g. 15 or 30)
 MIN_WIN_RATE_PCT = 00.0        # Minimum Acceptable Win Rate % (e.g. 50)
 MIN_BODY_RATIO = 0.5          # Candle mode: skip trade if prev body < X x pair's avg body (0 = off)
-BUY_ONLY = True             # True = skip every short trade, two BUY strategies per run
+BUY_ONLY = False             # True = skip every short trade, two BUY strategies per run
 # ====================================================================================
 
 # ---- Dollar-based trade model -------------------------------------------------
-TP_VALUES = [float(x) for x in range(1, 6)]   # take profit in USD: $1 ... $10
-SL_VALUES = [float(x) for x in range(1, 6)]   # stop loss in USD:   $1 ... $10
+TP_VALUES = [float(x) for x in range(1, 11)]   # take profit in USD: $1 ... $10
+SL_VALUES = [float(x) for x in range(1, 11)]   # stop loss in USD:   $1 ... $10
 
 LOT_SIZE = 0.01                                # every trade uses 0.01 lot
 UNITS_PER_LOT = 100_000
