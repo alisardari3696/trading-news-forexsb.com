@@ -2,7 +2,7 @@
 
 A ForexSB-compatible backtesting and walk-forward optimisation tool for economic-news trading on FX pairs. It reads pasted economic news events, simulates a fixed-lot TP/SL grid around each event, searches train/forward window combinations, and writes the results to a multi-sheet Excel workbook with a "Next Trade" signal.
 
-> **TODO:** Confirm the project name and the news-analysis logic against the final code. The sections below are based on `strategy_engine.py` and the pasted engine script.
+
 
 ## Features
 
