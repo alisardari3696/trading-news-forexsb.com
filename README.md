@@ -63,7 +63,7 @@ Edit the constants at the top of `strategy_engine.py`:
 | `ROLLOVER_SPREAD_ON` | True | Add extra spread on rollover bars |
 | `OUTPUT_DIR` | `./results` | Output folder |
 
-**Note:** `NZDUSD` and `USDCAD` appear twice in the settings dictionaries. In Python, the later entry overwrites the earlier one. *TODO: remove the duplicates or confirm which values are intended.*
+
 
 **Swap values:** the swap table for `EURUSD` and `GBPUSD` still contains "fill in" placeholders. Other pairs are estimated from major currencies. Replace these with your broker's actual values before relying on rollover results.
 
@@ -94,14 +94,6 @@ Results are saved to `results/<GROUP>_<timestamp>_ALL_RUNS_window_grid_search.xl
 └── results/                # Created at runtime
 ```
 
-## Roadmap / TODO
-
-- [ ] Add `requirements.txt`.
-- [ ] Document the news input format with an example file.
-- [ ] Fill in the broker swap values for EURUSD and GBPUSD.
-- [ ] Remove duplicate pair keys in the settings dictionaries.
-- [ ] Add unit tests for the rollover and same-candle logic.
-- [ ] Add an English and Persian README.
 
 ## Disclaimer
 
